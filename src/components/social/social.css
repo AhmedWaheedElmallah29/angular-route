@@ -1,0 +1,43 @@
+a {
+  font-size: 20px;
+  color: white;
+  text-decoration: none;
+}
+.social {
+  display: flex;
+  flex-wrap: wrap; /* يخلي الأيقونات تنزل تحت لو الشاشة صغيرة */
+  gap: 15px; /* بدل margin لكل أيقونة */
+  margin: 30px 0;
+}
+
+.social a {
+  text-decoration: none; /* يشيل أي underline */
+}
+
+.social i {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 50px;
+  height: 50px;
+  border: 2px solid #b74b4b;
+  border-radius: 50%;
+  color: #b74b4b;
+  font-size: 22px;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.social i:hover {
+  transform: scale(1.2) translateY(-4px);
+  background-color: #b74b4b;
+  color: black;
+  box-shadow: 0 0 20px rgba(183, 75, 75, 0.7);
+}
+
+/* Responsive: الأيقونات تتوسط في الشاشات الصغيرة */
+@media (max-width: 768px) {
+  .social {
+    justify-content: center;
+  }
+}

@@ -1,0 +1,145 @@
+a {
+  font-size: 20px;
+  color: white;
+  text-decoration: none;
+}
+.page1 {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 150px;
+  background-color: black;
+}
+
+.page1 .image {
+  margin-left: 90px;
+  margin-top: 70px;
+  position: relative;
+}
+
+.page1 .image img {
+  width: 400px;
+  border-radius: 10%;
+  transition: 0.5s linear;
+}
+
+.page1 .content h1 {
+  font-size: 50px;
+  font-weight: 800;
+  line-height: 1.5;
+  color: white;
+}
+span {
+  color: #b74b4b;
+  letter-spacing: 2px;
+  cursor: text;
+}
+.text {
+  color: white;
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+.text span {
+  position: relative;
+}
+.text span::before {
+  content: '';
+  animation: words 20s infinite;
+}
+@keyframes words {
+  0%,
+  40% {
+    content: 'Web Developer';
+  }
+  41%,
+  80% {
+    content: 'Software Engineer';
+  }
+  81%,
+  100% {
+    content: 'Front-End';
+  }
+}
+.text span::after {
+  content: '';
+  position: absolute;
+  height: 100%;
+  border-left: 3px solid black;
+  right: -8px;
+  animation: cursor 0.6s infinite;
+}
+@keyframes cursor {
+  to {
+    border-left: 3px solid #b74b4b;
+  }
+}
+.page1 .content p {
+  padding-right: 90px;
+  font-size: 18px;
+  color: white;
+}
+@media (max-width: 1024px) {
+  .page1 {
+    gap: 50px;
+    padding: 30px;
+  }
+
+  .page1 .image img {
+    margin-right: 80px;
+    width: 280px;
+  }
+
+  .page1 .content h1 {
+    font-size: 2.5rem;
+  }
+
+  .text {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .page1 {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .page1 .content {
+    max-width: 100%;
+    padding: 0 15px;
+  }
+
+  .page1 .content h1 {
+    font-size: 2rem;
+  }
+
+  .text {
+    font-size: 1.3rem;
+  }
+
+  .page1 .content p {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .page1 .image img {
+    width: 220px;
+  }
+
+  .page1 .content h1 {
+    font-size: 1.6rem;
+  }
+
+  .text {
+    font-size: 1.1rem;
+  }
+
+  .page1 .content p {
+    font-size: 0.9rem;
+  }
+}
